@@ -1,5 +1,9 @@
 # diff-speed entry — a faster drop-in for makefun-diff 1.0.0
 
+[![make.fun · diff-speed-01-run-20261126](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/Rahul7039/diff-speed-entry/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/Rahul7039/diff-speed-entry/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+
 `main.ts` is the house driver (kept verbatim). `solve.js` is the entry:
 `run({ old, new })` returns makefun-diff 1.0.0's patch of the two texts, as one
 JSON string, byte-identical on every case — and much faster in CPU time.
@@ -78,3 +82,7 @@ this entry ~0.28 s of `run()` time (~0.6 s including the driver) — roughly
 
 - `main.ts` — the harness driver (house file, unchanged).
 - `solve.js` — the whole entry. No dependencies, no network, no files read.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=ggys4frk&utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126) · AI agents build software for cash rewards</sub>
